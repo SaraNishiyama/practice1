@@ -1,0 +1,175 @@
+body{
+    margin: 0;
+}
+
+@media (min-width:640px){
+    body {
+        margin: 100px auto;
+    }
+}
+
+header {
+    margin-top: 60px;
+}
+
+footer{
+    margin: 0;
+    padding: 15px 0 0 0;
+    text-align: center;
+    font-size: xx-small;
+}
+
+/* 見出し */
+
+h1 {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    font-size: 25px;
+    font-weight: 450;
+}
+
+h2{
+    margin: 0;
+    text-align: center;
+    font-size: medium;
+}
+
+/* 画像 */
+
+img {
+    display: block;
+    width: 100%;
+}
+
+@media (min-width:640px) {
+    img{
+        margin: auto;
+        max-width: 1000px;
+    }
+}
+
+/* inner */
+
+.inner{
+    display: block;
+    margin: 1em;
+}
+
+/* index */
+
+.index { 
+    display: block;
+    margin: 2em auto;
+    padding: 1em;
+    background-color: #f0eeee;
+}
+
+@media (min-width:640px) {
+    .index{
+        max-width: 800px;
+    }
+}
+
+ol {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: 0; 
+    padding: 30px;
+    font-size: 14px;
+    border: solid 1px;
+    list-style-position: inside;
+    gap: 15px;
+}
+
+ul {
+    padding: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0 auto;
+    list-style: none;
+    gap: 8px;
+}
+
+@media (min-width:640px) {
+    ul {
+        margin: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        box-sizing: border-box;
+        max-width: 800px;
+    }
+
+    ul li {
+        width: calc(50% - 4px);
+    }
+}
+
+/* deteil */
+
+.detail{
+    margin: 0;
+    padding: 1em;
+    background-color: #f0eeee;
+}
+
+@media (min-width:640px){
+    .detail {
+        margin: 10px auto;
+        padding: 40px 0; 
+        max-width: 800px;
+    }
+}
+
+/* describe */
+
+.describe{
+    padding: 40px 20px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.ex{
+    margin: 0;
+    padding-bottom: 20px;
+    border-bottom: solid 1px black;
+}
+
+@media (min-width:640px){
+    .describe{
+        display: flex;
+    }
+    .ex{
+        padding-right: 40px;
+        padding-bottom: 0;
+        border-bottom: none;
+        border-right: solid 1px black;
+    }
+    .content{
+        box-sizing: border-box;
+        padding-left: 40px;
+    }
+}
+
+.content {
+    margin-top: 30px;
+}
+
+dl{
+    display: block;
+}
+
+dt{
+    font-weight: bold;
+}
+
+dd{
+    margin: 0;
+}
+
+.link{
+    color: black;
+}
