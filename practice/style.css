@@ -41,14 +41,10 @@ h2{
 img {
     display: block;
     width: 100%;
+    margin: auto;
+    max-width: 1000px;
 }
 
-@media (min-width:640px) {
-    img{
-        margin: auto;
-        max-width: 1000px;
-    }
-}
 
 /* inner */
 
@@ -63,23 +59,15 @@ img {
     display: block;
     margin: 2em auto;
     padding: 1em;
+    max-width: 800px;
     background-color: #f0eeee;
 }
 
-@media (min-width:640px) {
-    .index{
-        max-width: 800px;
-    }
-}
-
 ol {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
     margin: 0; 
     padding: 30px;
     font-size: 14px;
-    border: solid 1px;
+    border: solid 1px black;
     list-style-position: inside;
     gap: 15px;
 }
@@ -89,7 +77,6 @@ ul {
     text-align: center;
     display: flex;
     flex-direction: column;
-    margin-bottom: 0 auto;
     list-style: none;
     gap: 8px;
 }
@@ -111,7 +98,6 @@ ul {
 /* deteil */
 
 .detail{
-    margin: 0;
     padding: 1em;
     background-color: #f0eeee;
 }
@@ -138,24 +124,26 @@ ul {
     border-bottom: solid 1px black;
 }
 
+.content {
+    margin-top: 30px;
+}
+
 @media (min-width:640px){
     .describe{
         display: flex;
     }
+
     .ex{
         padding-right: 40px;
         padding-bottom: 0;
         border-bottom: none;
         border-right: solid 1px black;
     }
+
     .content{
         box-sizing: border-box;
         padding-left: 40px;
     }
-}
-
-.content {
-    margin-top: 30px;
 }
 
 dl{
